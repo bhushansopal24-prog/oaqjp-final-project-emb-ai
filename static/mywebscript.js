@@ -1,4 +1,4 @@
-"""Client-side request helper for the Emotion Detector page."""
+// Client-side request helper for the Emotion Detector page.
 
 async function RunSentimentAnalysis() {
     const input = document.getElementById("textToAnalyze");
